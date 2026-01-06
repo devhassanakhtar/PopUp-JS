@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  background-color: #e7cfbc;
+}
+
+.btn {
+  font-size: 20px;
+  font-weight: 600;
+  padding: 20px 40px;
+  border-radius: 10px;
+  border: 2px solid #966b9d;
+  background-color: #c98686;
+  color: white;
+  cursor: pointer;
+}
+
+.popup_body {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  top: -50%;
+  transform: scale(0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  visibility: hidden;
+  transition: .4s;
+}
+
+.popup {
+  border: 1px solid #966b9d;
+  width: 30%;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #c98686;
+  position: relative;
+}
+
+.popup img {
+  width: 20rem;
+  padding-left: 50px;
+}
+
+.popup i {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.popup h1 {
+  font-size: 45px;
+  font-family: "Monsieur La Doulaise", cursive;
+}
+
+.popup p {
+  font-size: 23px;
+}
+
+.close_btn {
+  padding: 15px 50px;
+  border: 1px solid #966b9d;
+  background-color: #e7cfbc;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.open_popup {
+  visibility: visible;
+  top: 0;
+  transform: scale(1);
+}
